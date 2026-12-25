@@ -1,0 +1,272 @@
+﻿<Window x:Class="liryc_music.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lyrica Desktop"
+        Height="650"
+        Width="850"
+        MinHeight="500"
+        MinWidth="650"
+        WindowStartupLocation="CenterScreen"
+        Background="#111116">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0">
+
+            <TextBlock Text="LYRICA"
+               FontSize="25"
+               FontWeight="Bold"
+               Foreground="#A477FF"/>
+
+            <TextBlock Text="Desktop Lyrics Companion"
+               FontSize="12"
+               Foreground="#888891"
+               Margin="0,4,0,0"/>
+
+            <Button Content="Open Floating Lyrics"
+            Width="170"
+            Height="36"
+            Margin="0,15,0,0"
+            HorizontalAlignment="Left"
+            Background="#A477FF"
+            Foreground="White"
+            BorderThickness="0"
+            Click="OpenFloatingLyricsButton_Click"/>
+
+            <Button Content="Open Lyrica Glass"
+            Width="170"
+            Height="36"
+            Margin="0,10,0,0"
+            HorizontalAlignment="Left"
+            Background="#42E8FF"
+            Foreground="#102027"
+            BorderThickness="0"
+            Click="OpenMiniPlayerButton_Click"/>
+
+            <Button Content="Settings"
+            Width="170"
+            Height="36"
+            Margin="0,10,0,0"
+            HorizontalAlignment="Left"
+            Background="#33333D"
+            Foreground="White"
+            BorderThickness="0"
+            Click="SettingsButton_Click"/>
+
+        </StackPanel>
+
+        <!-- Music Information -->
+        <Border Grid.Row="1"
+                Background="#1B1B24"
+                CornerRadius="14"
+                Padding="25"
+                Margin="0,25,0,0">
+
+            <StackPanel VerticalAlignment="Center">
+
+                <TextBlock Text="NOW PLAYING"
+                           FontSize="11"
+                           FontWeight="SemiBold"
+                           Foreground="#A477FF"
+                           Margin="0,0,0,15"/>
+
+                <TextBlock x:Name="TitleText"
+                           Text="No music playing"
+                           FontSize="26"
+                           FontWeight="Bold"
+                           Foreground="White"
+                           TextWrapping="Wrap"/>
+
+                <TextBlock x:Name="ArtistText"
+                           Text="Waiting for music..."
+                           FontSize="16"
+                           Foreground="#AAAAB5"
+                           Margin="0,8,0,0"/>
+
+                <TextBlock x:Name="AlbumText"
+                           Text="Album: -"
+                           FontSize="13"
+                           Foreground="#777783"
+                           Margin="0,12,0,0"/>
+
+                <TextBlock x:Name="PlaybackStatusText"
+                           Text="Status: -"
+                           FontSize="12"
+                           Foreground="#A477FF"
+                           Margin="0,18,0,0"/>
+
+                <StackPanel Orientation="Horizontal"
+                            Margin="0,8,0,0">
+
+                    <TextBlock Text="Position: "
+                               Foreground="#777783"
+                               FontSize="12"/>
+
+                    <TextBlock x:Name="PositionText"
+                               Text="00:00"
+                               Foreground="#AAAAB5"
+                               FontSize="12"/>
+
+                    <TextBlock Text="  /  "
+                               Foreground="#777783"
+                               FontSize="12"/>
+
+                    <TextBlock x:Name="DurationText"
+                               Text="00:00"
+                               Foreground="#AAAAB5"
+                               FontSize="12"/>
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+
+        <!-- Lyrics Panel -->
+        <Border Grid.Row="2"
+                Background="#1B1B24"
+                CornerRadius="14"
+                Padding="25"
+                Margin="0,20,0,0">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0"
+                           Text="LYRICS"
+                           FontSize="11"
+                           FontWeight="SemiBold"
+                           Foreground="#A477FF"
+                           Margin="0,0,0,20"/>
+
+
+                <StackPanel Grid.Row="1"
+            VerticalAlignment="Center"
+            HorizontalAlignment="Center">
+
+                    <!-- Previous Lyric -->
+                    <Grid x:Name="PreviousLyricContainer" Margin="0,0,0,18">
+
+                        <TextBlock Text="{Binding Text, ElementName=PreviousLyricText}"
+                   FontSize="16"
+                   Foreground="#00DFFF"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap">
+                            <TextBlock.Effect>
+                                <DropShadowEffect Color="#00DFFF"
+                                  BlurRadius="22"
+                                  ShadowDepth="0"
+                                  Opacity="0.55"/>
+                            </TextBlock.Effect>
+                        </TextBlock>
+
+                        <TextBlock Text="{Binding Text, ElementName=PreviousLyricText}"
+                   FontSize="16"
+                   Foreground="#00DFFF"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap">
+                            <TextBlock.Effect>
+                                <DropShadowEffect Color="#00DFFF"
+                                  BlurRadius="8"
+                                  ShadowDepth="0"
+                                  Opacity="0.9"/>
+                            </TextBlock.Effect>
+                        </TextBlock>
+
+                        <TextBlock x:Name="PreviousLyricText"
+                   FontSize="16"
+                   Foreground="#66DDEC"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap"/>
+                    </Grid>
+
+                    <!-- Current Lyric -->
+                    <Grid x:Name="CurrentLyricContainer" Margin="0,0,0,18">
+
+                        <TextBlock Text="{Binding Text, ElementName=LyricsPlaceholderText}"
+                   FontSize="21"
+                   FontWeight="SemiBold"
+                   Foreground="#00DFFF"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap">
+                            <TextBlock.Effect>
+                                <DropShadowEffect Color="#00DFFF"
+                                  BlurRadius="26"
+                                  ShadowDepth="0"
+                                  Opacity="0.8"/>
+                            </TextBlock.Effect>
+                        </TextBlock>
+
+                        <TextBlock Text="{Binding Text, ElementName=LyricsPlaceholderText}"
+                   FontSize="21"
+                   FontWeight="SemiBold"
+                   Foreground="#00DFFF"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap">
+                            <TextBlock.Effect>
+                                <DropShadowEffect Color="#00DFFF"
+                                  BlurRadius="9"
+                                  ShadowDepth="0"
+                                  Opacity="1"/>
+                            </TextBlock.Effect>
+                        </TextBlock>
+
+                        <TextBlock x:Name="LyricsPlaceholderText"
+                   FontSize="21"
+                   FontWeight="SemiBold"
+                   Foreground="#C5F9FF"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap"/>
+                    </Grid>
+
+                    <!-- Next Lyric -->
+                    <Grid x:Name="NextLyricContainer">
+
+                        <TextBlock Text="{Binding Text, ElementName=NextLyricText}"
+                   FontSize="16"
+                   Foreground="#00DFFF"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap">
+                            <TextBlock.Effect>
+                                <DropShadowEffect Color="#00DFFF"
+                                  BlurRadius="22"
+                                  ShadowDepth="0"
+                                  Opacity="0.55"/>
+                            </TextBlock.Effect>
+                        </TextBlock>
+
+                        <TextBlock Text="{Binding Text, ElementName=NextLyricText}"
+                   FontSize="16"
+                   Foreground="#00DFFF"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap">
+                            <TextBlock.Effect>
+                                <DropShadowEffect Color="#00DFFF"
+                                  BlurRadius="8"
+                                  ShadowDepth="0"
+                                  Opacity="0.9"/>
+                            </TextBlock.Effect>
+                        </TextBlock>
+
+                        <TextBlock x:Name="NextLyricText"
+                   FontSize="16"
+                   Foreground="#66DDEC"
+                   TextAlignment="Center"
+                   TextWrapping="Wrap"/>
+                    </Grid>
+
+                </StackPanel>
+
+
+            </Grid>
+        </Border>
+
+    </Grid>
+</Window>
