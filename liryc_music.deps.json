@@ -1,0 +1,221 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "liryc_music/1.0.0": {
+        "dependencies": {
+          "InTheHand.BluetoothLE": "4.0.45",
+          "NAudio": "3.4.0",
+          "System.Management": "11.0.1",
+          "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.26100.87"
+        },
+        "runtime": {
+          "liryc_music.dll": {}
+        }
+      },
+      "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.26100.87": {
+        "runtime": {
+          "Microsoft.Windows.SDK.NET.dll": {
+            "assemblyVersion": "10.0.26100.86",
+            "fileVersion": "10.0.26100.86"
+          },
+          "WinRT.Runtime.dll": {
+            "assemblyVersion": "2.3.1.0",
+            "fileVersion": "2.3.1.54291"
+          }
+        }
+      },
+      "InTheHand.BluetoothLE/4.0.45": {
+        "runtime": {
+          "lib/net9.0-windows10.0.19041/InTheHand.BluetoothLE.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.45.912",
+            "localPath": "InTheHand.BluetoothLE.dll"
+          }
+        }
+      },
+      "NAudio/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0",
+          "NAudio.Midi": "3.4.0",
+          "NAudio.Wasapi": "3.4.0",
+          "NAudio.WinMM": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0",
+            "localPath": "NAudio.dll"
+          }
+        }
+      },
+      "NAudio.Core/3.4.0": {
+        "dependencies": {
+          "System.Numerics.Tensors": "9.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Core.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0",
+            "localPath": "NAudio.Core.dll"
+          }
+        }
+      },
+      "NAudio.Midi/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0-windows10.0.19041/NAudio.Midi.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0",
+            "localPath": "NAudio.Midi.dll"
+          }
+        }
+      },
+      "NAudio.Wasapi/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.Wasapi.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0",
+            "localPath": "NAudio.Wasapi.dll"
+          }
+        }
+      },
+      "NAudio.WinMM/3.4.0": {
+        "dependencies": {
+          "NAudio.Core": "3.4.0",
+          "NAudio.Midi": "3.4.0"
+        },
+        "runtime": {
+          "lib/net9.0/NAudio.WinMM.dll": {
+            "assemblyVersion": "3.4.0.0",
+            "fileVersion": "3.4.0.0",
+            "localPath": "NAudio.WinMM.dll"
+          }
+        }
+      },
+      "System.CodeDom/11.0.1": {
+        "runtime": {
+          "lib/net10.0/System.CodeDom.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "System.CodeDom.dll"
+          }
+        }
+      },
+      "System.Management/11.0.1": {
+        "dependencies": {
+          "System.CodeDom": "11.0.1"
+        },
+        "runtime": {
+          "lib/net10.0/System.Management.dll": {
+            "assemblyVersion": "11.0.0.1",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "System.Management.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Management.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.1",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "runtimes/win/lib/net10.0/System.Management.dll"
+          }
+        }
+      },
+      "System.Numerics.Tensors/9.0.0": {
+        "runtime": {
+          "lib/net9.0/System.Numerics.Tensors.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809",
+            "localPath": "System.Numerics.Tensors.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "liryc_music/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.26100.87": {
+      "type": "runtimepack",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "InTheHand.BluetoothLE/4.0.45": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HM9pwGLXsvoqdhSR0buZrGW3z6O9/dJSccKWa2UDGQzqVSp6AUadnkGE7nykiEOmBCSljAlDXp5IPjuXJrH6nA==",
+      "path": "inthehand.bluetoothle/4.0.45",
+      "hashPath": "inthehand.bluetoothle.4.0.45.nupkg.sha512"
+    },
+    "NAudio/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DbDVOA+LboKfdVhZQAuyjZi2aV1ofgdYi+D+8IV2WchlGufJXVRPBtfxfJE0u2JbqXoAJ4Q1/lpRnQw1aCAh4Q==",
+      "path": "naudio/3.4.0",
+      "hashPath": "naudio.3.4.0.nupkg.sha512"
+    },
+    "NAudio.Core/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-O3zk7vTHEqe1escA5HSZKf8AxLVnlJd53MHrfYVsq6ejnveksW7Yg4PJzb4T1tfiNBabAY75Xng1Bfa+XOXdMQ==",
+      "path": "naudio.core/3.4.0",
+      "hashPath": "naudio.core.3.4.0.nupkg.sha512"
+    },
+    "NAudio.Midi/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H6WXg2BmVqT8VRz/2P+ZS1OpNm8b645s2oB7+P9m+0XSkl8UJkzvP0kRVyNMdtcpRmdSyLpsDFffqaKgCXxMvA==",
+      "path": "naudio.midi/3.4.0",
+      "hashPath": "naudio.midi.3.4.0.nupkg.sha512"
+    },
+    "NAudio.Wasapi/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-h7i7uyPSCQoYpI8rjmIeNRqmYNBVyhMERIXmkxvqbI8Sla82vIq6OsDmgZw8Zj3si1iutgIzyk/gCr+Pj9aM2A==",
+      "path": "naudio.wasapi/3.4.0",
+      "hashPath": "naudio.wasapi.3.4.0.nupkg.sha512"
+    },
+    "NAudio.WinMM/3.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6+AgTkt+XV63JWOLz51fNt2t0Q6Z3xa7CaiNNYiJBjHQSi1Tbh8ZQdmJ6koJNYI3xXoUgmYjPvWfHsi4Nap+Og==",
+      "path": "naudio.winmm/3.4.0",
+      "hashPath": "naudio.winmm.3.4.0.nupkg.sha512"
+    },
+    "System.CodeDom/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HmNWjxIvpzEZk4vURHjoR2bEEGRrwBuHxAvFpvIqM/2piBGAXa09667DVyMEAFwQ5iq7C5U995VvD1VG0W0ApQ==",
+      "path": "system.codedom/11.0.1",
+      "hashPath": "system.codedom.11.0.1.nupkg.sha512"
+    },
+    "System.Management/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jHh/AtKO2R9moMhMPHVSXVzF65iJdVHvLS8Fx7o8lGU41iveMNxUR5GPMSNR6BwC5UMcBAExcd8jai7//pYMrA==",
+      "path": "system.management/11.0.1",
+      "hashPath": "system.management.11.0.1.nupkg.sha512"
+    },
+    "System.Numerics.Tensors/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hyJB4UlpAi19Xr9AXzu2NuagKC4lPfHObNMEAA0HmqFz2rX7wKgzeYzO/jM/eBHDhnUGFFEjk5cOoJaxqg5J4A==",
+      "path": "system.numerics.tensors/9.0.0",
+      "hashPath": "system.numerics.tensors.9.0.0.nupkg.sha512"
+    }
+  }
+}

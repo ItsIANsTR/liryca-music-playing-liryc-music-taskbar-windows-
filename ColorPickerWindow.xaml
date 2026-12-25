@@ -1,0 +1,169 @@
+﻿<Window x:Class="liryc_music.Windows.ColorPickerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lyrica Color Picker"
+        Width="420"
+        Height="520"
+        WindowStartupLocation="CenterOwner"
+        Background="#111116"
+        Foreground="White"
+        ResizeMode="NoResize"
+        WindowStyle="SingleBorderWindow">
+
+    <Grid Margin="25">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="CUSTOM COLOR"
+                       FontSize="23"
+                       FontWeight="Bold"
+                       Foreground="#C5F9FF"/>
+
+            <TextBlock Text="Choose your own lyrics color"
+                       FontSize="13"
+                       Foreground="#888899"
+                       Margin="0,5,0,0"/>
+        </StackPanel>
+
+        <Border Grid.Row="1"
+                Height="1"
+                Background="#33333D"
+                Margin="0,20,0,20"/>
+
+        <!-- Color Preview -->
+        <StackPanel Grid.Row="2">
+            <TextBlock Text="Color Preview"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,10"/>
+
+            <Border x:Name="ColorPreview"
+                    Height="65"
+                    CornerRadius="12"
+                    Background="#00DFFF">
+
+                <TextBlock Text="LYRICS PREVIEW"
+                           FontSize="18"
+                           FontWeight="SemiBold"
+                           Foreground="#111116"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+            </Border>
+        </StackPanel>
+
+        <!-- HEX Input -->
+        <StackPanel Grid.Row="3"
+                    Margin="0,20,0,0">
+
+            <TextBlock Text="HEX Color"
+                       Margin="0,0,0,8"/>
+
+            <TextBox x:Name="HexColorInput"
+                     Text="#00DFFF"
+                     Height="38"
+                     Padding="10,8"
+                     FontSize="14"
+                     Background="#22222B"
+                     Foreground="White"
+                     BorderBrush="#444450"
+                     CaretBrush="White"
+                     TextChanged="HexColorInput_TextChanged"/>
+        </StackPanel>
+
+        <!-- Color Palette -->
+        <StackPanel Grid.Row="4"
+                    Margin="0,20,0,15">
+
+            <TextBlock Text="Quick Colors"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,12"/>
+
+            <UniformGrid Columns="5"
+                         Rows="2">
+
+                <Button Background="#00DFFF"
+                        Tag="#00DFFF"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#A477FF"
+                        Tag="#A477FF"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#FF80AB"
+                        Tag="#FF80AB"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#FFFFFF"
+                        Tag="#FFFFFF"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#FFB74D"
+                        Tag="#FFB74D"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#66BB6A"
+                        Tag="#66BB6A"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#42A5F5"
+                        Tag="#42A5F5"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#EC407A"
+                        Tag="#EC407A"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#AB47BC"
+                        Tag="#AB47BC"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+
+                <Button Background="#B0BEC5"
+                        Tag="#B0BEC5"
+                        Click="PaletteColor_Click"
+                        Margin="4"/>
+                
+            </UniformGrid>
+        </StackPanel>
+
+        <!-- Buttons -->
+        <Grid Grid.Row="5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="10"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Content="Cancel"
+                    Grid.Column="0"
+                    Height="40"
+                    Background="#33333D"
+                    Foreground="White"
+                    BorderThickness="0"
+                    Click="CancelButton_Click"/>
+
+            <Button Content="Apply Color"
+                    Grid.Column="2"
+                    Height="40"
+                    Background="#A477FF"
+                    Foreground="White"
+                    BorderThickness="0"
+                    Click="ApplyButton_Click"/>
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,84 @@
+﻿<Window x:Class="liryc_music.Windows.BluetoothPanelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Bluetooth"
+        Width="360"
+        Height="480"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True"
+        WindowStartupLocation="Manual">
+
+    <Border Background="#F010141E"
+            BorderBrush="#3838DDF5"
+            BorderThickness="1"
+            CornerRadius="14"
+            Padding="18">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0">
+                <TextBlock Text="LYRICA"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           Foreground="#38DDF5"/>
+
+                <TextBlock Text="BLUETOOTH DEVICES"
+                           FontSize="10"
+                           Foreground="#A477FF"
+                           Margin="0,4,0,14"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1"
+                        Orientation="Horizontal"
+                        Margin="0,0,0,12">
+
+                <Button x:Name="BackButton"
+                        Content="←"
+                        Width="42"
+                        Height="34"
+                        Margin="0,0,8,0"/>
+
+                <Button x:Name="BluetoothToggleButton"
+                        Content="Bluetooth"
+                        Height="34"
+                        Padding="12,0"/>
+
+                <Button x:Name="RefreshButton"
+                        Content="↻"
+                        Width="42"
+                        Height="34"
+                        Margin="8,0,0,0"/>
+            </StackPanel>
+
+            <ScrollViewer Grid.Row="2"
+                          VerticalScrollBarVisibility="Auto">
+
+                <StackPanel x:Name="DeviceListPanel">
+                    <TextBlock Text="No devices scanned yet"
+                               Foreground="#AAB4C5"
+                               HorizontalAlignment="Center"
+                               Margin="0,25,0,0"/>
+                </StackPanel>
+
+            </ScrollViewer>
+
+            <TextBlock Grid.Row="3"
+                       Text="LYRICA BLUETOOTH MANAGER"
+                       Foreground="#667080"
+                       FontSize="9"
+                       HorizontalAlignment="Center"
+                       Margin="0,12,0,0"/>
+
+        </Grid>
+    </Border>
+</Window>

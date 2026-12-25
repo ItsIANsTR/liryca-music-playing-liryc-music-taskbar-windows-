@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "PjODXGqJCOc=",
+  "success": true,
+  "projectFilePath": "C:\\visual studio comunity project\\liryc_music\\liryc_music.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\adria\\.nuget\\packages\\inthehand.bluetoothle\\4.0.45\\inthehand.bluetoothle.4.0.45.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\naudio\\3.4.0\\naudio.3.4.0.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\naudio.core\\3.4.0\\naudio.core.3.4.0.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\naudio.midi\\3.4.0\\naudio.midi.3.4.0.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\naudio.wasapi\\3.4.0\\naudio.wasapi.3.4.0.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\naudio.winmm\\3.4.0\\naudio.winmm.3.4.0.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\system.codedom\\11.0.1\\system.codedom.11.0.1.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\system.management\\11.0.1\\system.management.11.0.1.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\system.numerics.tensors\\9.0.0\\system.numerics.tensors.9.0.0.nupkg.sha512",
+    "C:\\Users\\adria\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.26100.87\\microsoft.windows.sdk.net.ref.10.0.26100.87.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,238 @@
+﻿<Window x:Class="liryc_music.Windows.TaskbarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:Shapes="clr-namespace:System.Windows.Shapes;assembly=PresentationFramework"
+        Title="Lyrica Taskbar"
+        Width="{x:Static SystemParameters.PrimaryScreenWidth}"
+        Height="80"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False">
+
+    <Grid>
+
+        <Border
+            Background="#E610121A"
+            BorderBrush="#5538DDF5"
+            BorderThickness="1"
+            CornerRadius="18"
+            Padding="12">
+
+            <Grid>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+
+                <StackPanel
+    x:Name="WorkspacePanel"
+    Orientation="Horizontal"
+    VerticalAlignment="Center">
+
+                    <Border x:Name="Workspace1" Tag="1"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="1" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot1" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace2" Tag="2"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="2" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot2" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace3" Tag="3"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="3" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot3" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace4" Tag="4"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="4" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot4" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace5" Tag="5"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="5" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot5" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace6" Tag="6"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="6" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot6" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace7" Tag="7"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="7" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot7" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace8" Tag="8"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="8" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot8" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="Workspace9" Tag="9"
+            MouseLeftButtonDown="Workspace_MouseLeftButtonDown"
+            Padding="10,5" CornerRadius="6">
+                        <StackPanel HorizontalAlignment="Center">
+                            <TextBlock Text="9" Foreground="#38DDF5" FontWeight="Bold"/>
+                            <Ellipse x:Name="WorkspaceDot9" Width="5" Height="5"
+                     Fill="Transparent" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                </StackPanel>
+
+                <Border
+                    Grid.Column="1"
+                    Background="#22FFFFFF"
+                    CornerRadius="10"
+                    Padding="14,6"
+                    VerticalAlignment="Center">
+
+                    <StackPanel HorizontalAlignment="Center">
+
+                        <TextBlock
+                            x:Name="TaskbarClock"
+                            Text="15:30"
+                            Foreground="White"
+                            FontSize="17"
+                            FontWeight="SemiBold"
+                            HorizontalAlignment="Center"/>
+
+                        <TextBlock
+                            x:Name="TaskbarDate"
+                            Text="Jumat, 18 Desember 2026"
+                            Foreground="#38DDF5"
+                            FontSize="12"
+                            HorizontalAlignment="Center"
+                            Margin="0,2,0,0"/>
+
+                    </StackPanel>
+
+                </Border>
+
+
+                <StackPanel
+                    Grid.Column="2"
+                    Orientation="Horizontal"
+                    VerticalAlignment="Center"
+                    HorizontalAlignment="Right">
+
+                    <!-- Audio Visualizer -->
+                    <StackPanel
+                        x:Name="VisualizerBarsPanel"
+                        Orientation="Horizontal"
+                        VerticalAlignment="Bottom"
+                        Height="12"
+                        Width="68"
+                        Margin="0,0,14,0"/>
+
+                    <!-- Now Playing -->
+                    <StackPanel VerticalAlignment="Center">
+
+                        <TextBlock
+                            x:Name="TaskbarSongTitle"
+                            Text="No music playing"
+                            Foreground="White"
+                            FontSize="12"
+                            FontWeight="SemiBold"/>
+
+                        <TextBlock
+                            x:Name="TaskbarArtist"
+                            Text="Waiting for music..."
+                            Foreground="#999DAA"
+                            FontSize="10"
+                            Margin="0,2,0,0"/>
+
+                    </StackPanel>
+
+                    <!-- Volume Control -->
+                    <StackPanel
+                        Orientation="Horizontal"
+                        VerticalAlignment="Center"
+                        Margin="18,0,5,0">
+
+                        <Button
+                            x:Name="VolumeButton"
+                            Content="🔊"
+                            Width="32"
+                            Height="32"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            Foreground="#38DDF5"
+                            FontSize="16"
+                            Cursor="Hand"/>
+
+                        <Slider
+                            x:Name="VolumeSlider"
+                            Width="85"
+                            Minimum="0"
+                            Maximum="100"
+                            Value="50"
+                            VerticalAlignment="Center"
+                            Margin="5,0,0,0"/>
+
+                        <TextBlock
+                            x:Name="VolumePercentage"
+                            Text="50%"
+                            Foreground="#38DDF5"
+                            FontSize="11"
+                            FontWeight="SemiBold"
+                            VerticalAlignment="Center"
+                            Margin="8,0,0,0"
+                            MinWidth="30"/>
+
+                    </StackPanel>
+
+                </StackPanel>
+
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

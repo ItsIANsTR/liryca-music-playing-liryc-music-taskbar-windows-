@@ -1,0 +1,84 @@
+﻿<Window x:Class="liryc_music.Windows.WifiPanelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lyrica Wi-Fi"
+        Width="360"
+        Height="480"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True"
+        WindowStartupLocation="Manual">
+
+    <Border Background="#F010141E"
+            BorderBrush="#3838DDF5"
+            BorderThickness="1"
+            CornerRadius="14"
+            Padding="18">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <StackPanel Grid.Row="0">
+                <Button x:Name="BackButton"
+            Content="← Back"
+            Width="75"
+            Height="28"
+            HorizontalAlignment="Left"
+            Margin="0,0,0,12"
+            Background="#202735"
+            Foreground="#38DDF5"
+            BorderBrush="#3838DDF5"/>
+
+                <TextBlock Text="LYRICA"
+               FontSize="23"
+               FontWeight="Bold"
+               Foreground="#38DDF5"/>
+
+                <TextBlock Text="AVAILABLE NETWORKS"
+               FontSize="11"
+               Foreground="#A477FF"
+               Margin="0,3,0,15"/>
+            </StackPanel>
+
+            <!-- Scan Controls -->
+            <DockPanel Grid.Row="1"
+                       Margin="0,0,0,12">
+
+                <TextBlock Text="Wi-Fi Networks"
+                           Foreground="White"
+                           FontSize="14"
+                           VerticalAlignment="Center"/>
+
+                <Button x:Name="RefreshButton"
+                        Content="⟳ Refresh"
+                        DockPanel.Dock="Right"
+                        Width="95"
+                        Height="30"/>
+            </DockPanel>
+
+            <!-- Network List -->
+            <ScrollViewer Grid.Row="2"
+                          VerticalScrollBarVisibility="Auto">
+
+                <StackPanel x:Name="NetworkListPanel"/>
+            </ScrollViewer>
+
+            <!-- Footer -->
+            <TextBlock Grid.Row="3"
+                       Text="LYRICA NETWORK CONTROL"
+                       Foreground="#777D91"
+                       FontSize="9"
+                       HorizontalAlignment="Center"
+                       Margin="0,12,0,0"/>
+        </Grid>
+    </Border>
+</Window>

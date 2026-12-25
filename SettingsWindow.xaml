@@ -1,0 +1,299 @@
+﻿<Window x:Class="liryc_music.Windows.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lyrica Settings"
+        Width="500"
+        Height="550"
+        WindowStartupLocation="CenterScreen"
+        Background="#111116"
+        Foreground="White"
+        ResizeMode="NoResize">
+
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="SETTINGS"
+                       FontSize="26"
+                       FontWeight="Bold"
+                       Foreground="#C5F9FF"/>
+
+            <TextBlock Text="Customize your floating lyrics experience"
+                       FontSize="13"
+                       Foreground="#888899"
+                       Margin="0,6,0,0"/>
+        </StackPanel>
+
+        <!-- Divider -->
+        <Border Grid.Row="1"
+                Height="1"
+                Background="#33333D"
+                Margin="0,24,0,24"/>
+
+        <!-- Settings Content -->
+        <ScrollViewer Grid.Row="2"
+                      VerticalScrollBarVisibility="Auto"
+                      HorizontalScrollBarVisibility="Disabled">
+
+            <StackPanel>
+
+                <TextBlock Text="Floating Lyrics"
+                           FontSize="18"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,20"/>
+
+                <TextBlock Text="Appearance"
+                           FontSize="14"
+                           Foreground="#A477FF"
+                           FontWeight="SemiBold"/>
+
+                <!-- Text Color -->
+                <TextBlock Text="Text Color"
+                           Margin="0,15,0,10"/>
+
+                <UniformGrid Columns="4"
+                             Margin="0,0,0,10">
+
+                    <Button Content="Cyan"
+                            Click="CyanButton_Click"
+                            Background="#00DFFF"
+                            Foreground="#111116"
+                            Margin="3"
+                            Padding="8"
+                            BorderThickness="0"/>
+
+                    <Button Content="Purple"
+                            Click="PurpleButton_Click"
+                            Background="#A477FF"
+                            Foreground="White"
+                            Margin="3"
+                            Padding="8"
+                            BorderThickness="0"/>
+
+                    <Button Content="White"
+                            Click="WhiteButton_Click"
+                            Background="#FFFFFF"
+                            Foreground="#111116"
+                            Margin="3"
+                            Padding="8"
+                            BorderThickness="0"/>
+
+                    <Button Content="Pink"
+                            Click="PinkButton_Click"
+                            Background="#FF80AB"
+                            Foreground="#111116"
+                            Margin="3"
+                            Padding="8"
+                            BorderThickness="0"/>
+
+                    <Button Content="＋ Custom Color"
+                            Height="38"
+                            Margin="3,8,3,0"
+                            Background="#252530"
+                            Foreground="#C5F9FF"
+                            BorderBrush="#A477FF"
+                            BorderThickness="1"
+                            Click="CustomColorButton_Click"/>
+
+                    <Button Content="＋ Custom Glow Color"
+                            Height="38"
+                            Margin="3,8,3,0"
+                            Background="#252530"
+                            Foreground="#A477FF"
+                            BorderBrush="#A477FF"
+                            BorderThickness="1"
+                            Click="CustomGlowColorButton_Click"/>
+
+                    <StackPanel Margin="3,20,3,0">
+
+                        <TextBlock Text="Glow Preset"
+                                   FontSize="14"
+                                   FontWeight="SemiBold"
+                                   Foreground="White"
+                                   Margin="0,0,0,10"/>
+
+
+                        <ComboBox x:Name="GlowPresetComboBox"
+          Height="38"
+          SelectedIndex="1"
+          Background="#252530"
+          Foreground="White"
+          BorderBrush="#A477FF"
+          Padding="8,5"
+          SelectionChanged="GlowPresetComboBox_SelectionChanged">
+
+                            <ComboBox.ItemContainerStyle>
+                                <Style TargetType="{x:Type ComboBoxItem}">
+                                    <Setter Property="Background" Value="#252530"/>
+                                    <Setter Property="Foreground" Value="White"/>
+                                    <Setter Property="Padding" Value="10,8"/>
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+
+                                    <Style.Triggers>
+                                        <Trigger Property="IsHighlighted" Value="True">
+                                            <Setter Property="Background" Value="#45405A"/>
+                                            <Setter Property="Foreground" Value="#C5F9FF"/>
+                                        </Trigger>
+                                        <Trigger Property="IsSelected" Value="True">
+                                            <Setter Property="Background" Value="#383044"/>
+                                            <Setter Property="Foreground" Value="#C5F9FF"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </ComboBox.ItemContainerStyle>
+
+                            <ComboBox.Template>
+                                <ControlTemplate TargetType="{x:Type ComboBox}">
+                                    <Grid>
+
+                                        <ToggleButton x:Name="ToggleButton"
+                              IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
+                              Focusable="False"
+                              ClickMode="Press">
+
+                                            <ToggleButton.Template>
+                                                <ControlTemplate TargetType="{x:Type ToggleButton}">
+                                                    <Border Background="#252530"
+                                    BorderBrush="#A477FF"
+                                    BorderThickness="1"
+                                    CornerRadius="6">
+
+                                                        <Grid>
+                                                            <ContentPresenter
+                                        Margin="10,0,35,0"
+                                        VerticalAlignment="Center"
+                                        Content="{Binding SelectionBoxItem, RelativeSource={RelativeSource AncestorType={x:Type ComboBox}}}"
+                                        TextElement.Foreground="White"/>
+
+                                                            <Path Data="M 0 0 L 5 5 L 10 0"
+                                          Stroke="#C5F9FF"
+                                          StrokeThickness="2"
+                                          HorizontalAlignment="Right"
+                                          VerticalAlignment="Center"
+                                          Margin="0,0,12,0"/>
+                                                        </Grid>
+                                                    </Border>
+                                                </ControlTemplate>
+                                            </ToggleButton.Template>
+                                        </ToggleButton>
+
+                                        <Popup x:Name="Popup"
+                       Placement="Bottom"
+                       IsOpen="{TemplateBinding IsDropDownOpen}"
+                       AllowsTransparency="True"
+                       Focusable="False"
+                       PopupAnimation="Fade">
+
+                                            <Border Background="#252530"
+                            BorderBrush="#A477FF"
+                            BorderThickness="1"
+                            CornerRadius="6"
+                            MinWidth="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType={x:Type ComboBox}}}"
+                            MaxHeight="200">
+
+                                                <ScrollViewer>
+                                                    <ItemsPresenter/>
+                                                </ScrollViewer>
+                                            </Border>
+                                        </Popup>
+
+                                    </Grid>
+                                </ControlTemplate>
+                            </ComboBox.Template>
+
+                            <ComboBoxItem Content="Soft" Tag="Soft"/>
+                            <ComboBoxItem Content="Neon" Tag="Neon"/>
+                            <ComboBoxItem Content="Ultra Neon" Tag="Ultra Neon"/>
+
+                        </ComboBox>
+
+
+                    </StackPanel>
+
+                </UniformGrid>
+
+                <!-- Glow Intensity -->
+                <TextBlock Text="Glow Intensity"
+                           Margin="0,15,0,8"/>
+                <Slider x:Name="GlowIntensitySlider"
+                        Minimum="0"
+                        Maximum="100"
+                        Value="75"
+                        TickFrequency="5"
+                        IsSnapToTickEnabled="False"
+                        ValueChanged="GlowIntensitySlider_ValueChanged"
+                        />
+
+                <TextBlock Text="{Binding Value, ElementName=GlowIntensitySlider,
+                              StringFormat={}{0:F0}%}"
+                           Foreground="#00DFFF"
+                           FontSize="12"
+                           HorizontalAlignment="Right"/>
+
+                <!-- Font Size -->
+                <TextBlock Text="Font Size"
+                           Margin="0,20,0,8"/>
+
+                <Slider x:Name="FontSizeSlider"
+                        Minimum="12"
+                        Maximum="40"
+                        Value="22"
+                        TickFrequency="1"
+                        IsSnapToTickEnabled="False"
+                        ValueChanged="FontSizeSlider_ValueChanged"
+                        Margin="0,0,0,5"/>
+
+                <TextBlock Text="{Binding Value, ElementName=FontSizeSlider,
+                              StringFormat={}{0:F0} px}"
+                           Foreground="#00DFFF"
+                           FontSize="12"
+                           HorizontalAlignment="Right"/>
+
+                <!-- Background Transparency -->
+                <TextBlock Text="Background Transparency"
+                           Margin="0,20,0,8"/>
+
+                <Slider x:Name="BackgroundTransparencySlider"
+                        Minimum="0"
+                        Maximum="100"
+                        Value="80"
+                        TickFrequency="5"
+                        IsSnapToTickEnabled="False"
+                        ValueChanged="BackgroundTransparencySlider_ValueChanged"
+                        Margin="0,0,0,5"/>
+
+                <TextBlock Text="{Binding Value, ElementName=BackgroundTransparencySlider,
+                              StringFormat={}{0:F0}%}"
+                           Foreground="#00DFFF"
+                           FontSize="12"
+                           HorizontalAlignment="Right"/>
+
+                <!-- Animation Speed -->
+                <TextBlock Text="Animation Speed"
+           Margin="0,20,0,8"/>
+
+                <Slider x:Name="AnimationSpeedSlider"
+                        Minimum="50"
+                        Maximum="500"
+                        Value="220"
+                        TickFrequency="10"
+                        IsSnapToTickEnabled="False"
+                        ValueChanged="AnimationSpeedSlider_ValueChanged"
+                        Margin="0,0,0,5"/>
+
+                <TextBlock Text="{Binding Value, ElementName=AnimationSpeedSlider,
+              StringFormat={}{0:F0} ms}"
+                       Foreground="#00DFFF"
+                       FontSize="12"
+                       HorizontalAlignment="Right"/>
+
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Window>
